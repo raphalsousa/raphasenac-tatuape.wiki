@@ -19,3 +19,4 @@ Existem exceções com 1.5V, mas o padrão é 3V
 🔎 Meça sempre com multímetro → é o jeito mais confiável, já que as cores não seguem mais regra.
 
 📌 Este repositório reúne conteúdo de estudo em hardware e eletrônica aplicada à informática. 
+
