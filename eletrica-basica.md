@@ -20,3 +20,6 @@ Existem exceções com 1.5V, mas o padrão é 3V
 
 📌 Este repositório reúne conteúdo de estudo em hardware e eletrônica aplicada à informática. 
 
+<img width="1024" height="497" alt="captura" src="https://github.com/user-attachments/assets/b837fcec-05e9-4e4b-8d5c-867fc8ba3f5b" />
+
+
