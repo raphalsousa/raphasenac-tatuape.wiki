@@ -79,7 +79,37 @@ MOSFETs são os componentes usados no VRM para regular a energia.
 
 📌 Resumo:
 O VRM é responsável por fornecer a energia correta para o processador e memória.
-Se ele não for eficiente ou estiver sobrecarregado, pode superaquecer e comprometer a estabilidade do sistema.**
+Se ele não for eficiente ou estiver sobrecarregado, pode superaquecer e comprometer a estabilidade do sistema.**   
+
+
+**AULA DIA 25/09
+nvidia -DLSS
+amd-FSR
+upscan
+
+XT-extreme XTX-extreme max
+FE-edição do fabricante
+se trabalhar mais frio maior desempenho- RXT5090 nvidia placa com maior desempenho atualmente
+
+Full Hd- rtx5060
+Quad Hd mais Vram- 5070 ou Rtx 5060 TI 16GB
+vram- memoria de video
+quem precisa de vram e o IA-inteligencia artificial eles usam muito.
+
+**minerar criptomoeda precisa de muita vram.**
+
+PC normal precisa de apenas 1 placa de video
+
+
+
+
+
+
+
+
+
+
+
 
 stock do jeito que ele vem de fabrica
 
