@@ -82,6 +82,8 @@ O VRM é responsável por fornecer a energia correta para o processador e memór
 Se ele não for eficiente ou estiver sobrecarregado, pode superaquecer e comprometer a estabilidade do sistema.**   
 
 
+
+
 **AULA DIA 25/09
 nvidia -DLSS
 amd-FSR
@@ -94,7 +96,7 @@ se trabalhar mais frio maior desempenho- RXT5090 nvidia placa com maior desempen
 Full Hd- rtx5060
 Quad Hd mais Vram- 5070 ou Rtx 5060 TI 16GB
 vram- memoria de video
-quem precisa de vram e o IA-inteligencia artificial eles usam muito.
+**quem precisa de vram e o IA-inteligencia artificial eles usam muito.**
 
 **minerar criptomoeda precisa de muita vram.**
 
