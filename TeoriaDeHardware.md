@@ -215,4 +215,60 @@ pesquisa; modelo; Placa de Vídeo Palit NVIDIA GeForce RTX 5060 Infinity 3, 8GB,
 
 
 
+**Aula dia 30/09/25
+PC COMPLETO PARA FULLHD COMPETITIVO ATE 6.500,00
+-Processador Intel Core i5-12400, 2.5GHz (4.4GHz Max Turbo), Cache 18MB, LGA 1700 - BX8071512400  
+R$899,90
+https://www.kabum.com.br/produto/283713/processador-intel-core-i5-12400-2-5ghz-4-4ghz-max-turbo-cache-18mb-lga-1700-bx8071512400?utm_id=22429436063&gad_source=1&gad_campaignid=22429436063&gbraid=0AAAAADx-HyGqmAsDpOYrGLRBdoUYc9VJh&gclid=EAIaIQobChMI15f5oKOBkAMVclRIAB0Utg61EAYYAiABEgKBq_D_BwE
+
+-Placa de Vídeo Galax GTX 1660 Super NVIDIA GeForce 6GB, GDDR6 - 60SRL7DSY91S
+R$1.333,32
+https://www.amazon.com.br/NVIDIA-GEFORCE-192BITS-DUAL-FAN-GRAFFITI/dp/B0BHWZ7DXX/ref=asc_df_B0BHWZ7DXX?mcid=65a9aed39f8931a0915059ec800c4201&tag=googleshopp00-20&linkCode=df0&hvadid=709884378214&hvpos=&hvnetw=g&hvrand=4414983120134568046&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196420&hvtargid=pla-2161011284352&psc=1&language=pt_BR&gad_source=1
+
+-Placa-Mãe Gigabyte B660M DS3H, Intel LGA 1700, mATX, DDR4, M.2 NVME, Preto - B660M DS3H DDR4
+R$999,00
+https://share.google/3GFWVLLsZut51x4qx
+
+-Memória: 16 GB DDR4 3200 MHz (kit 2×8 ou 1×16) — R$ ~509,90 (ex.: anúncios ~R$509,90)
+https://a.co/d/cqMZJmG
+
+-SSD: 500 GB NVMe (Kingston/Kingston NV3 ou similar) — R$ ~322,80. 
+(https://a.co/d/aJhZQoX)
+
+-Fonte: 550W 80 Plus (Rise Mode / equivalente) — R$ ~299,99 (ex.: Rise Mode Zeus). 
+https://a.co/d/5FF74bM
+
+-Gabinete: Mid-tower básico com fans — R$ ~189,99 (modelos baratos encontrados por R$189–259)**
+(https://www.onecs.com.br/gabinete-gamer-fortrek-cruiser-mid-tower-rgb?utm_source=Site&utm_medium=GoogleMerchant&utm_campaign=GoogleMerchant&sku=SQSDRJU8V-branco&gad_source=1&gad_campaignid=23032750946&gbraid=0AAAABA9-vxUE5Vj2_e0wlYoyNwuVcpLXP&gclid=EAIaIQobChMI8Pf9oaSBkAMVQiVECB0BMgyeEAQYAiABEgJ-QvD_BwE)
+
+PC COMPLETO PARA 144OP JOGOS MODO HISTORIA ATE 10.000,00
+-Processador AMD Ryzen 5 7600, 5.1GHz Max Turbo, Cache 38MB, AM5, 6 Núcleos, Vídeo Integrado - 100-100001015BOX
+R$ 1.249
+https://a.co/d/b6sjcRF
+
+-Placa de Vídeo RX 7600 Series Graphics Cards XFX AMD Radeon, 8GB GDDR6 - RX-76PQICKBY
+R$ 1.799,99
+https://www.kabum.com.br/produto/463543/placa-de-video-rx-7600-series-graphics-cards-xfx-amd-radeon-8gb-gddr6-rx-76pqickby?utm_id=22429436057&gad_source=1&gad_campaignid=22429436057&gbraid=0AAAAADx-HyGxHmB3LPXaEs1rtQuxWIgKe&gclid=EAIaIQobChMIybXp8aKBkAMVcWVIAB1ECTCiEAQYAyABEgI2lPD_BwE
+
+-PRE VENDA - Placa Mae Gigabyte B650M Gaming Wifi, DDR5, Socket AMD AM5, M-ATX, Chipset AMD B650, B650M-GAMING-WIFI
+ R$1.029,99
+https://www.pichau.com.br/placa-mae-gigabyte-b650m-gaming-wifi-ddr5-socket-amd-am5-m-atx-chipset-amd-b650-b650m-gaming-wifi?gad_source=1&gad_campaignid=22184670223&gbraid=0AAAAADvAK91TYd_XhYq_V_Wu_vNA_-VWc&gclid=EAIaIQobChMI44fO36KBkAMVHyRECB358gQhEAQYAiABEgJAB_D_BwE
+
+-Memória RAM Kingston Fury Beast, 16GB, 5200MHz, DDR5, CL40, para Intel XMP, Preto - KF552C40BB-16
+R$ 373,99
+https://www.terabyteshop.com.br/produto/19726/memoria-ddr5-kingston-fury-beast-16gb-5200mhz-black-kf552c40bb-16
+
+-SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G
+R$389,99
+https://a.co/d/0vCWQZn
+
+-Fonte (PSU)
+650W 80 Plus Bronze (ex.: MSI/XFX/Cougar) — ~R$ 319,99 – R$ 400. Suficiente e com margem para upgrades moderados. 
+https://a.co/d/dwIZCAw
+
+
+
+PC COMPLETO PARA TRABALHO PESADO E EDIÇÃO DE VIDEO ATE 8.000,00
+
+
 
