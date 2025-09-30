@@ -1,23 +1,23 @@
 **Placa de video**Welcome to the raphasenac-tatuape wiki!**📊 Comparativo Técnico – CPUs High-End 🎮 Ryzen 7 9800X3D vs Ryzen 9 9950X**
 
-9800X3D (8c/16t, 96 MB L3 3D V-Cache) → Superior em jogos devido a:
-Latência menor (1 CCD + V-Cache).
+**9800X3D (8c/16t, 96 MB L3 3D V-Cache) → Superior em jogos devido a:
+Latência menor (1 CCD + V-Cache).**
 
-Cache massivo reduzindo acessos à RAM.
+**Cache massivo reduzindo acessos à RAM.**
 
-Jogos não escalam além de 8 núcleos de forma eficiente.
+**Jogos não escalam além de 8 núcleos de forma eficiente.**
 
-9950X (16c/32t, 80 MB L3) → Melhor em produtividade pesada:
+**9950X (16c/32t, 80 MB L3) → Melhor em produtividade pesada:
 Render, compilação, edição de vídeo, IA local.
-Clocks:
+Clocks:**
 
 9950X: 4.3 / 5.7 GHz
 
-9800X3D: 4.7 / 5.2 GHz (+V-Cache compensa menor boost).
-Preço (BR):
+**9800X3D: 4.7 / 5.2 GHz (+V-Cache compensa menor boost).
+Preço (BR):**
 
-9950X ≈ R$ 3.999
-9800X3D ≈ R$ 3.099 → melhor custo/benefício em jogos.
+**9950X ≈ R$ 3.999**
+**9800X3D ≈ R$ 3.099 → melhor custo/benefício em jogos.**
 
 Resolução:
 1080p/1440p (GPU high-end) → 9800X3D lidera.
