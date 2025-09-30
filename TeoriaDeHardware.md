@@ -11,7 +11,7 @@ Latência menor (1 CCD + V-Cache).**
 Render, compilação, edição de vídeo, IA local.**
 **Clocks:**
 
-9950X: 4.3 / 5.7 GHz
+**9950X: 4.3 / 5.7 GHz**
 
 **9800X3D: 4.7 / 5.2 GHz (+V-Cache compensa menor boost).
 Preço (BR):**
@@ -51,7 +51,7 @@ Preço (BR):**
 **✅ Resumo Final**
 **Ryzen 9800X3D → Melhor escolha para gamers (cache, latência, custo/benefício).**
 
-** 9950X → Superior em produtividade multi-thread extrema.**
+**9950X → Superior em produtividade multi-thread extrema.**
 
 **Intel Ultra 9 285 → Mais completo em IA, eficiência, GPU integrada e segurança.**
 
