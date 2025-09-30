@@ -250,7 +250,7 @@ https://a.co/d/b6sjcRF
 R$ 1.799,99
 https://www.kabum.com.br/produto/463543/placa-de-video-rx-7600-series-graphics-cards-xfx-amd-radeon-8gb-gddr6-rx-76pqickby?utm_id=22429436057&gad_source=1&gad_campaignid=22429436057&gbraid=0AAAAADx-HyGxHmB3LPXaEs1rtQuxWIgKe&gclid=EAIaIQobChMIybXp8aKBkAMVcWVIAB1ECTCiEAQYAyABEgI2lPD_BwE
 
--PRE VENDA - Placa Mae Gigabyte B650M Gaming Wifi, DDR5, Socket AMD AM5, M-ATX, Chipset AMD B650, B650M-GAMING-WIFI
+ - Placa Mae Gigabyte B650M Gaming Wifi, DDR5, Socket AMD AM5, M-ATX, Chipset AMD B650, B650M-GAMING-WIFI
  R$1.029,99
 https://www.pichau.com.br/placa-mae-gigabyte-b650m-gaming-wifi-ddr5-socket-amd-am5-m-atx-chipset-amd-b650-b650m-gaming-wifi?gad_source=1&gad_campaignid=22184670223&gbraid=0AAAAADvAK91TYd_XhYq_V_Wu_vNA_-VWc&gclid=EAIaIQobChMI44fO36KBkAMVHyRECB358gQhEAQYAiABEgJAB_D_BwE
 
@@ -266,9 +266,12 @@ https://a.co/d/0vCWQZn
 650W 80 Plus Bronze (ex.: MSI/XFX/Cougar) — ~R$ 319,99 – R$ 400. Suficiente e com margem para upgrades moderados. 
 https://a.co/d/dwIZCAw
 
-
+-Gabinete Gamer Mancer CV100 Purple Edition | Mid-Tower | Lateral De Vidro | Com 3 Fans | Branco | MCR-CV100-PEW
+R$266,90
+https://a.co/d/eMFNtSR
 
 PC COMPLETO PARA TRABALHO PESADO E EDIÇÃO DE VIDEO ATE 8.000,00
+
 
 
 
