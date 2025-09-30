@@ -271,6 +271,9 @@ R$266,90
 https://a.co/d/eMFNtSR
 
 PC COMPLETO PARA TRABALHO PESADO E EDIÇÃO DE VIDEO ATE 8.000,00
+-AMD Ryzen 9 7900 (12 núcleos / 24 threads, ótimo para renderização e multitarefa)
+R$ 2.499
+https://a.co/d/ci5q2Tc
 
 
 
