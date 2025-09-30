@@ -31,7 +31,7 @@ Resolução:
 AM5, sem cooler incluso
 Uso: multitarefa extrema e workloads pesados
 
-📌 Intel Ultra 9 285
+**📌 Intel Ultra 9 285
 Arquitetura híbrida: 8 P-cores + 16 E-cores = 24c/24t
 
 Frequência: até 5.6 GHz
@@ -47,7 +47,7 @@ NPU: 13 TOPS (IA dedicada)
 Expansões: PCIe 5.0/4.0, Thunderbolt 4, 24 linhas
 
 Soquete: FCLGA1851, TjMax 105°C
-Extras: Thread Director, vPro, AES, TDT
+Extras: Thread Director, vPro, AES, TDT**
 
 ✅ Resumo Final
 Ryzen 9800X3D → Melhor escolha para gamers (cache, latência, custo/benefício).
