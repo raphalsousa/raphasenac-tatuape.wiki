@@ -66,15 +66,10 @@
 - **01/10:** Apresentação e encerramento do projeto  
 
 ---
+<img width="467" height="506" alt="image" src="https://github.com/user-attachments/assets/edcba084-44e0-406a-a882-3ac2fb8d24d2" />
+          
+<img width="528" height="575" alt="image" src="https://github.com/user-attachments/assets/e2312157-cea1-4503-9c1b-b8e6337b8afc" />
 
-## 📄 Estrutura do Projeto (Pages)
-- EletricaBasicaArduino  
-- EletronicaBasicaArduino  
-- Luiza Maia  
-- Robô ‐ *RaMiLuZa*  
-- TeoriadeHardware  
 
 ---
 
-📂 **Repositório GitHub:**  
-[luizasenac-tatuape.wiki](https://github.com/maiialuiza/luizasenac-tatuape.wiki.git)  
