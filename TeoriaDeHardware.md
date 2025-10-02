@@ -1,4 +1,16 @@
-# Welcome to the raphasenac-tatuape wiki!  
+📌 Componentes da Placa-Mãe
+<img width="606" height="607" alt="image" src="https://github.com/user-attachments/assets/5862e18c-52a0-4cb9-8a2f-9cafab5949f7" />
+
+
+<img width="2400" height="2400" alt="image" src="https://github.com/user-attachments/assets/abbcdc1f-9199-4a21-bbf5-3979186d5a9d" />
+
+⚡ VRM (Voltage Regulator Module)
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/1ae58bd7-5beb-4e78-804f-285e26a0f3b8" />
+
+✨ Material produzido durante as aulas práticas de Hardware e Arquitetura de Computadores.
+<img width="396" height="398" alt="image" src="https://github.com/user-attachments/assets/861a29e9-b0fc-4d0e-9514-421585e7c195" />
+
+
 
 ## 📊 Comparativo Técnico – CPUs High-End 🎮  
 ### Ryzen 7 9800X3D vs Ryzen 9 9950X  
