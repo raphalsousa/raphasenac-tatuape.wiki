@@ -1,221 +1,171 @@
-**Placa de video** **Welcome to the raphasenac-tatuape wiki!** **📊 Comparativo Técnico – CPUs High-End 🎮 Ryzen 7 9800X3D vs Ryzen 9 9950X**
+# Welcome to the raphasenac-tatuape wiki!  
 
-**9800X3D (8c/16t, 96 MB L3 3D V-Cache) → Superior em jogos devido a:
-Latência menor (1 CCD + V-Cache).**
+## 📊 Comparativo Técnico – CPUs High-End 🎮  
+### Ryzen 7 9800X3D vs Ryzen 9 9950X  
 
-**Cache massivo reduzindo acessos à RAM.**
+**Ryzen 7 9800X3D** (8c/16t, 96 MB L3 3D V-Cache)  
+✅ Superior em jogos devido a:  
+- Latência menor (1 CCD + V-Cache).  
+- Cache massivo reduzindo acessos à RAM.  
+- Jogos não escalam além de 8 núcleos de forma eficiente.  
 
-**Jogos não escalam além de 8 núcleos de forma eficiente.**
+**Ryzen 9 9950X** (16c/32t, 80 MB L3)  
+✅ Melhor em produtividade pesada: Render, compilação, edição de vídeo, IA local.  
 
-**9950X (16c/32t, 80 MB L3) → Melhor em produtividade pesada:
-Render, compilação, edição de vídeo, IA local.**
-**Clocks:**
+Clocks:  
+- **9950X**: 4.3 / 5.7 GHz  
+- **9800X3D**: 4.7 / 5.2 GHz (+V-Cache compensa menor boost)  
 
-**9950X: 4.3 / 5.7 GHz**
+💰 Preço (BR):  
+- **9950X** ≈ R$ 3.999  
+- **9800X3D** ≈ R$ 3.099 → melhor custo/benefício em jogos.  
 
-**9800X3D: 4.7 / 5.2 GHz (+V-Cache compensa menor boost).
-Preço (BR):**
+Resolução:  
+- **1080p/1440p (GPU high-end)** → 9800X3D lidera.  
+- **4K** → diferença mínima (GPU limitada).  
 
-**9950X ≈ R$ 3.999**
-**9800X3D ≈ R$ 3.099 → melhor custo/benefício em jogos.**
+---
 
-**Resolução:**
-**1080p/1440p (GPU high-end) → 9800X3D lidera.**
+## ⚡ AMD Ryzen 9 9950X3D
+- 16c/32t – até 5.7 GHz  
+- AM5, sem cooler incluso  
+- Uso: multitarefa extrema e workloads pesados  
 
-**4K → diferença mínima (GPU limitada).**
+---
 
-**⚡ AMD Ryzen 9 9950X3D**
+## 📌 Intel Ultra 9 285
+- Arquitetura híbrida: 8 P-cores + 16 E-cores = 24c/24t  
+- Frequência: até 5.6 GHz  
+- Cache: 36 MB L3  
+- Consumo: 65W base / 182W turbo  
+- RAM: até 192 GB DDR5 (6400 MHz, ECC)  
+- GPU integrada: até 8K@60Hz, Quick Sync, 4 monitores  
+- NPU: 13 TOPS (IA dedicada)  
+- Expansões: PCIe 5.0/4.0, Thunderbolt 4, 24 linhas  
+- Soquete: FCLGA1851, TjMax 105°C  
+- Extras: Thread Director, vPro, AES, TDT  
 
-**16c/32t – até 5.7 GHz**
+---
 
-**AM5, sem cooler incluso**
-**Uso: multitarefa extrema e workloads pesados**
+## ✅ Resumo Final
+- **Ryzen 9800X3D** → Melhor escolha para gamers (cache, latência, custo/benefício).  
+- **Ryzen 9 9950X** → Superior em produtividade multi-thread extrema.  
+- **Intel Ultra 9 285** → Mais completo em IA, eficiência, GPU integrada e segurança.  
 
-**📌 Intel Ultra 9 285**
-**Arquitetura híbrida: 8 P-cores + 16 E-cores = 24c/24t**
+---
 
-**Frequência: até 5.6 GHz**
-**Cache: 36 MB L3**
-
-**Consumo: 65W base / 182W turbo**
-**RAM: até 192 GB DDR5 (6400 MHz, ECC)**
-
-**GPU integrada: até 8K@60Hz, Quick Sync, 4 monitores**
-
-**NPU: 13 TOPS (IA dedicada)**
-**Expansões: PCIe 5.0/4.0, Thunderbolt 4, 24 linhas**
-
-**Soquete: FCLGA1851, TjMax 105°C**
-**Extras: Thread Director, vPro, AES, TDT**
-
-**✅ Resumo Final**
-**Ryzen 9800X3D → Melhor escolha para gamers (cache, latência, custo/benefício).**
-
-**9950X → Superior em produtividade multi-thread extrema.**
-
-**Intel Ultra 9 285 → Mais completo em IA, eficiência, GPU integrada e segurança.**
-
-**Intel Ultra 9 285 → Mais completo em IA, eficiência, GPU integrada e segurança.**
-
-**Intel Ultra 9 285 → Mais completo em IA, eficiência, GPU integrada e segurança.**
-
-
-**Soquete do processador**
-- **Conector de energia**
-- **VRM (Módulo Regulador de Voltagem)**
-- **Conectores para ventoinhas/bombas**
-- **Conectores de LED**
-- **the bug LED ou DEBUG LED**
-- **Memória RAM**
-- **Fornece energia para toda a placa-mãe**
-- **Conector para portas USB**
-- **Conectores para ventoinhas do gabinete**
-- **Conectores para SSD e HDD**
-- **Conectores do painel frontal**
-- **Conector Tipo C – frontal do gabinete**
-- **Módulo de Plataforma Confiável (TPM)**
-- **Conectores de áudio frontal**
-- **(não identificado)**
-- **Chipset da placa-mãe**
-- **Firmware da placa-mãe (BIOS/UEFI)**
-- **Slot PCI Express x16**  
-  Para placa de vídeo, reforçado em metal.
-- **Slot PCI Express x1**  
-  Expansão menor – placa de som, rede, etc.
-- **Slot PCI Express x4**  
-  Expansão para SSDs NVMe adicionais, placas de captura, etc.
+## 🖥️ Componentes da Placa-Mãe
+- Soquete do processador  
+- Conector de energia  
+- **VRM** (Módulo Regulador de Voltagem)  
+- Conectores para ventoinhas/bombas  
+- Conectores de LED (ARGB, RGB)  
+- Debug LED  
+- Memória RAM  
+- Conectores para portas USB  
+- Conector Tipo C – frontal do gabinete  
+- Conectores SATA (SSD/HDD)  
+- Conectores painel frontal  
+- TPM (Módulo de Plataforma Confiável)  
+- Conectores de áudio frontal  
+- **Chipset da placa-mãe**  
+- **Firmware (BIOS/UEFI)**  
+- Slots PCIe (x16, x1, x4)  
 - **VRM (Voltage Regulator Module)**  
-  (Repetido, mas incluído conforme listado)
 
-<img width="606" height="607" alt="image" src="https://github.com/user-attachments/assets/bf2a7e86-6ee5-424a-a303-a5d58feb6d7a" />
+---
 
+## 🔥 VRM – Explicação
+- Quando o **VRM** não dá conta de alimentar o processador → ele esquenta e o sistema desliga (**throttling**).  
+- Se o VRM atingir **120–140 °C**, ativa-se uma trava de segurança.  
+- **DrMOS** é mais eficiente e esquenta menos.  
+- **MOSFETs** regulam energia no VRM.  
 
-**VRM (Voltage Regulator Module)**
+📌 **Resumo:** O VRM fornece energia correta para CPU/RAM. Se for fraco, superaquece e causa instabilidade.  
 
-<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/c8b332f7-1985-454a-9629-d230432a2252"/>
+---
 
-**Quando o VRM não dá conta de alimentar o processador, ele esquenta e o sistema desliga.
-→ Esse fenômeno é chamado de throttling.
-Se o VRM atingir 120 °C a 140 °C, ativa-se uma trava de segurança.
-DrMOS é mais eficiente e esquenta menos.
-MOSFETs são os componentes usados no VRM para regular a energia.
+## 🖼️ Aulas
 
-📌 Resumo:
-O VRM é responsável por fornecer a energia correta para o processador e memória.
-Se ele não for eficiente ou estiver sobrecarregado, pode superaquecer e comprometer a estabilidade do sistema.**   
+### Aula 25/09
+- **NVIDIA** → DLSS  
+- **AMD** → FSR Upscan  
+- Sufixos:  
+  - XT = Extreme  
+  - XTX = Extreme Max  
+  - FE = Founders Edition (do fabricante, trabalha mais frio)  
+- **RTX 5090** → placa NVIDIA mais forte atualmente.  
+- **Full HD** → RTX 5060  
+- **Quad HD** → mais VRAM → RTX 5070 ou RTX 5060 Ti 16 GB  
+- VRAM é essencial para **IA e mineração de criptomoedas**.  
+- PC normal → apenas **1 placa de vídeo**.  
+- **Stock** = modo de fábrica.  
 
+---
 
+### Aula 11/09 – Nomes dos Componentes
+- **PWM** – conectores FAN  
+- **RGB 12v (4 pinos)** e **ARGB 5v (3 pinos)**  
+- **Speaker** → emite bipes de diagnóstico:  
+  - Longos/espaciados → problema na RAM  
+  - Rápidos/contínuos → problema na GPU  
+- **POST** – auto teste de inicialização  
+- **USB 3.0 (azuis)** → mais rápidas  
+- **USB 2.0 (pretas)** → mais lentas  
 
+📍 Ordem dos componentes numerados:  
+1. CPU (4+4)  
+2. VRM  
+3. Socket do processador  
+4. PWM FAN  
+5. ARGB  
+6. DEBUG  
+7. ATX  
+8. USB 3.x  
+9. USB C  
+10. CHA FAN  
+11. SATA  
+12. Painel frontal  
+13. USB 2.0  
+14. Áudio  
+15. NVMe SSD  
+16. Placa de vídeo  
+17. PCIe 1x  
+18. PCIe 4x  
+19. Bateria  
+20. Memória RAM  
 
-**AULA DIA 25/09
-nvidia -DLSS
-amd-FSR
-upscan
+---
 
-XT-extreme XTX-extreme max
-FE-edição do fabricante
-se trabalhar mais frio maior desempenho- RXT5090 nvidia placa com maior desempenho atualmente
+### Aula 16/09 – Placas-Mãe
+- **AMD**  
+  - A = Entrada  
+  - B = Intermediário  
+  - X = Topo de linha  
+- **Intel**  
+  - H = Entrada  
+  - Z = Topo de linha  
 
-Full Hd- rtx5060
-Quad Hd mais Vram- 5070 ou Rtx 5060 TI 16GB
-vram- memoria de video
-**quem precisa de vram e o IA-inteligencia artificial eles usam muito.**
+---
 
-**minerar criptomoeda precisa de muita vram.**
+### Aula 19/09 – GPUs (Nomenclatura)
+- **Final 50** = Básica  
+- **Final 60** = Intermediária  
+- **Final 70** = Intermediária/Topo  
 
-PC normal precisa de apenas 1 placa de video
+---
 
+## 🔎 Pesquisa
+**Modelo:** Placa de Vídeo Palit NVIDIA GeForce RTX 5060 Infinity 3  
+- 8 GB GDDR7  
+- DLSS, Ray Tracing  
+- Código: NE75060019P1-GB2063S  
 
+---
 
+## 📌 Aula dia 30/09/25
+(Conteúdo registrado sobre placas de vídeo e arquitetura NVIDIA/AMD)  
 
-
-
-
-
-
-
-
-
-stock do jeito que ele vem de fabrica
-
-
-
-AULA 11/09
-NOME DOS COMPONENTES DA PLACA ABAIXO;
-<img width="2400" height="2400" alt="image" src="https://github.com/user-attachments/assets/c4f2b670-8b2f-451e-86c5-de7b0df99483" />
-
-
-PWM-conectores da FAN para ela girar
-RGB 12v- 4 pinos
-ARGB 5v- 3 pinos 
-PWM- conectores da FAN para ela girar RGB 12v- 4 pinos ARGB 5v- 3 pinos quando exite um speaker eles faz certos sons Bipes longos e espaçados podem indicar problema na memoria RAM Bipes rapidos sem espaços pode indicar problema na placa de video POST- alto teste de inicialização AS USB azuis (3.0) são mais rapidas, já as pretas (2.0) são mais devagar
-
-
-
-1- CPU (4+4)
-2- VRM  
-3-socket do processador
-4- PWM FAN
-5- ARGB
-6- DEBUG
-7- ATX
-8- USB 3.X
-9- USB C
-10- CHA FAN
-11-SATA
-12- PAINEL FRONTAL
-13- USB 2.0
-14- AUDIO
-15- NVME SSD
-16- PLACA DE VIDEO
-17-PCI E 1X
-18- PCI EXPRESS 4X
-19- BATERIA
-20- MEMORIA RAM
-
-
-
-1- socket do processador
-2- VRM
-3- PWM FAN
-4- MEMORIA
-5- CPU 4+4
-6-DEBUG
-7-ATX
-8- USB C
-9-
-10-
-11-
-12-
-13-
-14-
-15-
-16-
-17
-18-
-19-
-20-
-
-AULA DO DIA 16/09
-placa mae da AMD 
-A-entrada
-B- intermediario 
-X-topo de limha
-
-Placa mae da intel
-H- entrada
-2- topo de linha
-
-AULA DO DIA 19/09
-QUANDO TERMINA COM 50 E A MAIS BASICA
-QUANDO TERMINA COM 60 E A INTERMEDIARIA
-QUANDO TERMINA COM 70 E INTERMEDIARIA PARA TOP
-
-pesquisa; modelo; Placa de Vídeo Palit NVIDIA GeForce RTX 5060 Infinity 3, 8GB, GDDR7, DLSS, Ray Tracing, NE75060019P1-GB2063S
-
-
-
-**Aula dia 30/09/25
 # 🖥️ Aula dia 30/09/25 — Configurações de PC
 
 ---
