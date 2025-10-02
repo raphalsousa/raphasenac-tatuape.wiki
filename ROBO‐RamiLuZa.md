@@ -7,7 +7,7 @@
 📅 Duração
 Início: 24/09
 Término: 01/10
-Total: 2 Dias
+Total: 2 Dias##
 
 ##🧰 Materiais Utilizados
 Sensor Ultrassônico HC-SR04 (1 ou 2 unidades)
