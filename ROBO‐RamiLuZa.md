@@ -113,6 +113,5 @@ Agora temos mais confiança e habilidade para enfrentar novos projetos com mais 
 
 ---
 
-Se quiser, posso exportar isso como um arquivo `.md` ou transformar em PDF com formatação visual. É só pedir!
 
 
