@@ -69,3 +69,54 @@
 
 ---
 
+
+# ✅ Dificuldades Enfrentadas e Superadas
+
+Durante o processo de montagem, encontramos alguns desafios técnicos. Abaixo, listamos cada um deles com uma breve explicação:
+
+---
+
+## 1. 🔥 Soldar  
+**Dificuldade:** Controlar a temperatura do ferro e aplicar a quantidade certa de estanho sem criar curto-circuitos.  
+**Solução:** Aprendemos a aquecer corretamente os componentes antes de aplicar a solda e usar a quantidade ideal de material.
+
+---
+
+## 2. ✂️ Desencapar fios  
+**Dificuldade:** Remover o isolamento dos fios sem danificar o condutor interno.  
+**Solução:** Utilizamos ferramentas apropriadas (como alicate desencapador) e técnicas mais precisas para preservar os fios.
+
+---
+
+## 3. ➕➖ Identificar o lado positivo e negativo  
+**Dificuldade:** Risco de conectar os componentes de forma invertida, o que pode danificar o circuito.  
+**Solução:** Estudamos os padrões de cores dos fios, usamos multímetro e consultamos esquemas elétricos para garantir as conexões corretas.
+
+---
+
+## 4. 📟 Colocar o sensor  
+**Dificuldade:** Posicionar corretamente o sensor nos pinos certos e garantir o funcionamento.  
+**Solução:** Observamos o datasheet do sensor e testamos em protoboard antes da fixação definitiva.
+
+---
+
+## 5. 🧵 Colocar os fios  
+**Dificuldade:** Organizar e fixar os fios de forma firme e segura no circuito.  
+**Solução:** Cortamos os fios no tamanho adequado, utilizamos conectores, fita isolante e técnicas de organização.
+
+---
+
+## 🎉 Superamos Tudo!
+
+Apesar dos obstáculos, **conseguimos superar todas essas dificuldades com paciência, aprendizado e trabalho em equipe**.  
+Agora temos mais confiança e habilidade para enfrentar novos projetos com mais segurança e precisão.
+
+---
+
+```
+
+---
+
+Se quiser, posso exportar isso como um arquivo `.md` ou transformar em PDF com formatação visual. É só pedir!
+
+
