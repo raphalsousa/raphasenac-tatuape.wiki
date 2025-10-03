@@ -3,18 +3,18 @@
 
 ## 📅 Duração
 - **Início:** 24/09  
-- **Término:** 01/10  
-- **Total:** 2 Dias  
+- **Término:** 03/10  
+- **Total:** 3 Dias  
 
 ---
 
 ## 🧰 Materiais Utilizados
-- Sensor Ultrassônico HC-SR04 (1 ou 2 unidades)  
-- Motores DC com rodas  
+- Sensor (1 ou 2 unidades)  
+- Motores  
 - Roda boba  
-- Fios jumpers  
-- Bateria 9V ou pack de pilhas  
-- Chassi para robô  
+- Fios   
+- Bateria 9V ou pack de pilhas    
+- Suporte para robô  
 - Suporte para baterias  
 - Parafusos e espaçadores  
 
@@ -35,7 +35,7 @@
 1. Montagem do chassi e fixação das rodas  
 2. Instalação dos motores e roda boba  
 3. Instalação do sensor ultrassônico na parte frontal  
-4. Conexão dos componentes na protoboard  
+4. Conexão dos componentes, fios etc na protoboard  
 5. Testes e correções  
 
 ---
@@ -58,8 +58,8 @@
 - **24/09:** Instalação de motores e sensores  
 - **01/10:** Montagem elétrica  
 - **01/10:** Testes e ajustes  
-- **01/10:** Verificações finais  
-- **01/10:** Apresentação e encerramento do projeto  
+- **03/10:** Verificações finais  
+- **03/10:** Apresentação e encerramento do projeto  
 
 ---
 
