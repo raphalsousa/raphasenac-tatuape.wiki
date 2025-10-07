@@ -327,24 +327,17 @@ A seguir, alguns modelos com desempenho, capacidades e preços médios no Brasil
 - **Mais desempenho:** Samsung 870 EVO.  
 - **Mais espaço barato:** WD Green 1 TB e SanDisk SSD Plus 1 TB. 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-# | SSD | Uso / Como Instalar | Compatibilidade
--- | -- | -- | --
-1 | Crucial BX500 – 500 GB | Instalar como SSD principal ou secundário; conectar cabo SATA + energia. Ideal para Windows 10/11, Linux, jogos e programas. | Desktop com SATA III/II, notebooks 2,5" SATA; compatível com placas-mãe recentes e antigas.
-2 | Adata SU650 – 480 GB | Ótimo para upgrade de notebooks e PCs antigos; instalar o sistema ou usar como armazenamento rápido. | Desktop/Notebook com conector SATA; funciona em PCs antigos com SATA II também.
-3 | SanDisk SSD Plus – 1 TB | Ideal para grandes jogos, backups rápidos, armazenamento de arquivos grandes; instalar via SATA, inicializar e formatar se secundário. | Desktops 2,5" ou adaptador 3,5", notebooks com baia de 2,5" SATA.
-4 | Kingston A400 – 240 GB | Melhor para SO + programas essenciais; instalação rápida em notebook ou desktop; menos espaço para arquivos grandes. | PCs de entrada, notebooks mais antigos, placas-mãe SATA II/III.
-5 | WD Green – 1 TB | SSD de armazenamento; instalar como secundário ou principal para usuários que precisam de espaço grande sem gastar muito. | Desktop/notebook SATA III/II; boa opção para upgrades em notebooks antigos.
-6 | AllTek In – 256 GB | SSD intermediário para PC de trabalho ou games leves; instalar como principal ou secundário. | Desktop/notebook com porta SATA; compatível com Windows, Linux e MacOS (via formatação).
-7 | Patriot Burst Elite – 120 GB | Ideal para instalar o sistema operacional apenas; muito pouco espaço para arquivos ou jogos. | PCs de entrada, notebooks pequenos ou antigos; laptops ultrafinos que aceitam 2,5" SATA.
-8 | PNY CS900 – 250 GB | SSD rápido para sistema + alguns programas; pode ser secundário para acelerar acesso a dados. | Desktop/notebook 2,5" SATA; funciona em PCs antigos com SATA II.
-9 | MSI Spatium S270 – 480 GB | Bom para PC gamer ou workstation leve; instalar como drive principal para sistema e jogos. | Desktop/notebook 2,5" SATA III; compatível com PCs gamer recentes ou antigos com SATA.
-10 | Samsung 870 EVO – 1 TB | Melhor desempenho SATA; ideal para SO, programas, jogos pesados e armazenamento rápido; instalar via SATA, formatar se necessário. | Desktop/notebook 2,5" SATA III/II; recomendado para notebooks modernos e PCs de alto desempenho.
+# Guia de SSDs SATA – Uso e Compatibilidade
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
- 
+| #  | SSD                              | Uso / Como Instalar                                                                                                                    | Compatibilidade                                                                                  |
+| -- | -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| 1  | **Crucial BX500 – 500 GB**       | Instalar como SSD principal ou secundário; conectar cabo SATA + energia. Ideal para Windows 10/11, Linux, jogos e programas.           | Desktop com SATA III/II, notebooks 2,5" SATA; compatível com placas-mãe recentes e antigas.      |
+| 2  | **Adata SU650 – 480 GB**         | Ótimo para upgrade de notebooks e PCs antigos; instalar o sistema ou usar como armazenamento rápido.                                   | Desktop/Notebook com conector SATA; funciona em PCs antigos com SATA II também.                  |
+| 3  | **SanDisk SSD Plus – 1 TB**      | Ideal para grandes jogos, backups rápidos, armazenamento de arquivos grandes; instalar via SATA, inicializar e formatar se secundário. | Desktops 2,5" ou adaptador 3,5", notebooks com baia de 2,5" SATA.                                |
+| 4  | **Kingston A400 – 240 GB**       | Melhor para SO + programas essenciais; instalação rápida em notebook ou desktop; menos espaço para arquivos grandes.                   | PCs de entrada, notebooks mais antigos, placas-mãe SATA II/III.                                  |
+| 5  | **WD Green – 1 TB**              | SSD de armazenamento; instalar como secundário ou principal para usuários que precisam de espaço grande sem gastar muito.              | Desktop/notebook SATA III/II; boa opção para upgrades em notebooks antigos.                      |
+| 6  | **AllTek In – 256 GB**           | SSD intermediário para PC de trabalho ou games leves; instalar como principal ou secundário.                                           | Desktop/notebook com porta SATA; compatível com Windows, Linux e MacOS (via formatação).         |
+| 7  | **Patriot Burst Elite – 120 GB** | Ideal para instalar o sistema operacional apenas; muito pouco espaço para arquivos ou jogos.                                           | PCs de entrada, notebooks pequenos ou antigos; laptops ultrafinos que aceitam 2,5" SATA.         |
+| 8  | **PNY CS900 – 250 GB**           | SSD rápido para sistema + alguns programas; pode ser secundário para acelerar acesso a dados.                                          | Desktop/notebook 2,5" SATA; funciona em PCs antigos com SATA II.                                 |
+| 9  | **MSI Spatium S270 – 480 GB**    | Bom para PC gamer ou workstation leve; instalar como drive principal para sistema e jogos.                                             | Desktop/notebook 2,5" SATA III; compatível com PCs gamer recentes ou antigos com SATA.           |
+| 10 | **Samsung 870 EVO – 1 TB**       | Melhor desempenho SATA; ideal para SO, programas, jogos pesados e armazenamento rápido; instalar via SATA, formatar se necessário.     | Desktop/notebook 2,5" SATA III/II; recomendado para notebooks modernos e PCs de alto desempenho. |
