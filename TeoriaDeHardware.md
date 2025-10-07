@@ -212,4 +212,117 @@ Resolução:
 
 ---
 
-📌 *Configurações separadas por objetivo (Competitivo, Jogos História 1440p, Edição de Vídeo).*  
+📌 *Configurações separadas por objetivo (Competitivo, Jogos História 1440p, Edição de Vídeo).* 
+
+ AULA 07/10
+# Pesquisa sobre SSD SATA – Desempenho, Marcas, Valores e Uso
+
+Os SSDs SATA são opções acessíveis e eficientes para upgrades em computadores e notebooks.  
+A seguir, alguns modelos com desempenho, capacidades e preços médios no Brasil.
+
+---
+
+## 1. Crucial BX500 – 500 GB
+- **Capacidade:** 500 GB  
+- **Velocidade de Leitura:** 500 MB/s  
+- **Velocidade de Gravação:** 500 MB/s  
+- **Dimensões:** 100,45 x 69,85 x 7 mm  
+- **Valor médio:** R$ 200 – R$ 250  
+- **Links:** [Mercado Livre](https://www.mercadolivre.com.br) | [Amazon](https://www.amazon.com.br)  
+
+---
+
+## 2. Adata SU650 – 480 GB
+- **Capacidade:** 480 GB  
+- **Velocidade de Leitura:** 520 MB/s  
+- **Velocidade de Gravação:** 450 MB/s  
+- **Dimensões:** 100,45 x 69,85 x 7 mm  
+- **Valor médio:** R$ 180 – R$ 220  
+- **Links:** [Mercado Livre](https://www.mercadolivre.com.br) | [Amazon](https://www.amazon.com.br)  
+
+---
+
+## 3. SanDisk SSD Plus – 1 TB
+- **Capacidade:** 1 TB  
+- **Velocidade de Leitura:** 545 MB/s  
+- **Velocidade de Gravação:** 350 MB/s  
+- **Dimensões:** 100,58 x 69,85 x 7 mm  
+- **Valor médio:** R$ 350 – R$ 450  
+- **Links:** [Mercado Livre](https://www.mercadolivre.com.br) | [Amazon](https://www.amazon.com.br)  
+
+---
+
+## 4. Kingston A400 – 240 GB
+- **Capacidade:** 240 GB  
+- **Velocidade de Leitura:** 500 MB/s  
+- **Velocidade de Gravação:** 350 MB/s  
+- **Dimensões:** 100 x 69,9 x 7 mm  
+- **Valor médio:** R$ 120 – R$ 160  
+- **Links:** [Mercado Livre](https://www.mercadolivre.com.br) | [Amazon](https://www.amazon.com.br)  
+
+---
+
+## 5. WD Green – 1 TB
+- **Capacidade:** 1 TB  
+- **Velocidade de Leitura:** 545 MB/s  
+- **Velocidade de Gravação:** 430 MB/s  
+- **Dimensões:** 100,58 x 69,85 x 7 mm  
+- **Valor médio:** R$ 400 – R$ 500  
+- **Links:** [Mercado Livre](https://www.mercadolivre.com.br) | [Amazon](https://www.amazon.com.br)  
+
+---
+
+## 6. AllTek In – 256 GB
+- **Capacidade:** 256 GB  
+- **Velocidade de Leitura:** 550 MB/s  
+- **Velocidade de Gravação:** 500 MB/s  
+- **Dimensões:** 117 x 87 x 7 mm  
+- **Valor médio:** R$ 110 – R$ 150  
+- **Links:** [Mercado Livre](https://www.mercadolivre.com.br) | [Amazon](https://www.amazon.com.br)  
+
+---
+
+## 7. Patriot Burst Elite – 120 GB
+- **Capacidade:** 120 GB  
+- **Velocidade de Leitura:** 450 MB/s  
+- **Velocidade de Gravação:** 320 MB/s  
+- **Dimensões:** 100 x 69 x 7 mm  
+- **Valor médio:** R$ 90 – R$ 120  
+- **Links:** [Mercado Livre](https://www.mercadolivre.com.br) | [Amazon](https://www.amazon.com.br)  
+
+---
+
+## 8. PNY CS900 – 250 GB
+- **Capacidade:** 250 GB  
+- **Velocidade de Leitura:** 535 MB/s  
+- **Velocidade de Gravação:** 500 MB/s  
+- **Dimensões:** 99,06 x 69,85 x 7 mm  
+- **Valor médio:** R$ 140 – R$ 180  
+- **Links:** [Mercado Livre](https://www.mercadolivre.com.br) | [Amazon](https://www.amazon.com.br)  
+
+---
+
+## 9. MSI Spatium S270 – 480 GB
+- **Capacidade:** 480 GB  
+- **Velocidade de Leitura:** 500 MB/s  
+- **Velocidade de Gravação:** 450 MB/s  
+- **Dimensões:** 100,2 x 69,85 x 7 mm  
+- **Valor médio:** R$ 200 – R$ 250  
+- **Links:** [Mercado Livre](https://www.mercadolivre.com.br) | [Amazon](https://www.amazon.com.br)  
+
+---
+
+## 10. Samsung 870 EVO – 1 TB
+- **Capacidade:** 1 TB  
+- **Velocidade de Leitura:** 560 MB/s  
+- **Velocidade de Gravação:** 530 MB/s  
+- **Dimensões:** 100,07 x 69,85 x 7 mm  
+- **Valor médio:** R$ 450 – R$ 600  
+- **Links:** [Mercado Livre](https://www.mercadolivre.com.br) | [Amazon](https://www.amazon.com.br)  
+
+---
+
+# Conclusão
+- **Melhor custo-benefício:** Kingston A400 e Adata SU650.  
+- **Mais desempenho:** Samsung 870 EVO.  
+- **Mais espaço barato:** WD Green 1 TB e SanDisk SSD Plus 1 TB.  
