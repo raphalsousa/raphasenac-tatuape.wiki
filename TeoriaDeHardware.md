@@ -383,6 +383,7 @@ Isso significa que você poderia gravar **300.000 GB** de dados nele antes de co
 \*Estimativa considerando gravações médias de **50 GB por dia**.
 
 ~não desfragmente o SSD, acaba com a vida ultil
+
 nao se economiza em fonte
 
 
