@@ -380,4 +380,9 @@ Isso significa que você poderia gravar **300.000 GB** de dados nele antes de co
 | **500 GB**        | 1,5 milhão de horas            | ~300 TBW                  | ~16 anos (50 GB/dia) |
 | **1 TB**          | 1,5 milhão de horas            | ~600 TBW                  | ~32 anos (50 GB/dia) |
 
-\*Estimativa considerando gravações médias de **50 GB por dia**.  
+\*Estimativa considerando gravações médias de **50 GB por dia**.
+
+~não desfragmente o SSD, acaba com a vida ultil
+nao se economiza em fonte
+
+
