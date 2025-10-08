@@ -341,3 +341,43 @@ A seguir, alguns modelos com desempenho, capacidades e preços médios no Brasil
 | 8  | **PNY CS900 – 250 GB**           | SSD rápido para sistema + alguns programas; pode ser secundário para acelerar acesso a dados.                                          | Desktop/notebook 2,5" SATA; funciona em PCs antigos com SATA II.                                 |
 | 9  | **MSI Spatium S270 – 480 GB**    | Bom para PC gamer ou workstation leve; instalar como drive principal para sistema e jogos.                                             | Desktop/notebook 2,5" SATA III; compatível com PCs gamer recentes ou antigos com SATA.           |
 | 10 | **Samsung 870 EVO – 1 TB**       | Melhor desempenho SATA; ideal para SO, programas, jogos pesados e armazenamento rápido; instalar via SATA, formatar se necessário.     | Desktop/notebook 2,5" SATA III/II; recomendado para notebooks modernos e PCs de alto desempenho. |
+
+
+# Aula 08/10
+
+## MTBF  
+**MTBF** significa *Mean Time Between Failures* (Tempo Médio Entre Falhas).  
+É uma métrica de confiabilidade que indica o tempo médio que um sistema ou componente opera antes de apresentar falha e precisar de reparo.  
+
+- Um **MTBF mais alto** significa que o equipamento é mais confiável.  
+- Serve para **planejamento de manutenção** e **melhoria da eficiência operacional**.  
+
+📌 **Exemplo prático:**  
+Um SSD com **MTBF de 1,5 milhão de horas** indica que, estatisticamente, ele funcionará em média **171 anos** de uso contínuo antes de uma falha ocorrer.  
+*(Na prática, significa que a chance de falha é extremamente baixa durante sua vida útil real.)*  
+
+---
+
+## TBW  
+**TBW** significa *Terabytes Written* (Terabytes Gravados).  
+É uma métrica que indica a quantidade total de dados que podem ser gravados em um **SSD (unidade de estado sólido)** ao longo da sua vida útil, antes de começar a degradar e potencialmente falhar.  
+
+- Mede a **durabilidade de um SSD**.  
+- Quanto maior o TBW, **mais gravações** o SSD suporta sem comprometer sua confiabilidade.  
+
+📌 **Exemplo prático:**  
+Um SSD de **500 GB** pode ter um **TBW de 300 TB**.  
+Isso significa que você poderia gravar **300.000 GB** de dados nele antes de começar a apresentar riscos de falha.  
+➡️ Se você gravar **50 GB por dia**, esse SSD duraria em torno de **16 anos** até atingir o limite de TBW.  
+
+---
+
+## 📊 Tabela Comparativa (MTBF e TBW de SSDs)
+
+| Capacidade do SSD | MTBF (Tempo Médio Entre Falhas) | TBW (Terabytes Gravados) | Vida útil estimada* |
+|-------------------|--------------------------------|---------------------------|----------------------|
+| **250 GB**        | 1,5 milhão de horas            | ~150 TBW                  | ~8 anos (50 GB/dia)  |
+| **500 GB**        | 1,5 milhão de horas            | ~300 TBW                  | ~16 anos (50 GB/dia) |
+| **1 TB**          | 1,5 milhão de horas            | ~600 TBW                  | ~32 anos (50 GB/dia) |
+
+\*Estimativa considerando gravações médias de **50 GB por dia**.  
