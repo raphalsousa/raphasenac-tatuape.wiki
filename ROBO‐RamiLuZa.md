@@ -115,5 +115,7 @@ Agora temos mais confiança e habilidade para enfrentar novos projetos com mais 
 <img wiCth="849" height="599" alt="image" src="https://github.com/user-attachments/assets/ebaa1022-c496-4c8a-a7ba-376a479ca1e4" />
 
 # Circuito Robô - Versão 2 (Chave Geral de Desligar)
+<img width="1045" height="551" alt="image" src="https://github.com/user-attachments/assets/629342a5-2762-4d5a-98b1-4556315ec5df" />
+
 
 
