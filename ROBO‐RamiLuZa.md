@@ -125,9 +125,11 @@ Agora temos mais confiança e habilidade para enfrentar novos projetos com mais 
 
 # Circuito Versão-1
 <img wiCth="849" height="599" alt="image" src="https://github.com/user-attachments/assets/ebaa1022-c496-4c8a-a7ba-376a479ca1e4" />
+https://www.tinkercad.com/things/9Jo7xvSY1X6-fantastic-elzing?sharecode=2TLWJ4OfvjlxyBN6O3UfkPSl0JGrK3-uAt_hiXwaW5g
+
 
 # Circuito Robô - Versão 2 (Chave Geral de Desligar)
 <img width="1045" height="551" alt="image" src="https://github.com/user-attachments/assets/629342a5-2762-4d5a-98b1-4556315ec5df" />
-
+https://www.tinkercad.com/things/kZw9byAcMDs-exquisite-borwo
 
 
