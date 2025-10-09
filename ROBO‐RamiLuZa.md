@@ -1,5 +1,17 @@
 
-# ✅ Projeto: Robô Desviador de Obstáculos
+# 🤖 Projeto: Robô que Desvia de Obstáculos
+
+## 📌 Descrição
+Este projeto tem como objetivo desenvolver um **robô autônomo** capaz de **detectar e desviar de obstáculos** utilizando sensores.  
+O foco é aplicar conceitos de **eletricidade, eletrônica e lógica de funcionamento** em um projeto prático e colaborativo.  
+
+---
+
+## 👩‍💻 Autoras
+- **Raphaelle**  
+- **Zahara**  
+- **Yasmin**  
+- **Luiza**  
 
 ## 📅 Duração
 - **Início:** 24/09  
