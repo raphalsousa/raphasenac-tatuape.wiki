@@ -112,6 +112,8 @@ Agora temos mais confiança e habilidade para enfrentar novos projetos com mais 
 <img width="1240" height="1754" alt="image" src="https://github.com/user-attachments/assets/76fc25d5-647f-422c-8278-55c1b08e9ec6" />
 
 
+<img width="849" height="599" alt="image" src="https://github.com/user-attachments/assets/ebaa1022-c496-4c8a-a7ba-376a479ca1e4" />
+
 
 
 
