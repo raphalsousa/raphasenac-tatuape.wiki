@@ -386,4 +386,38 @@ Isso significa que você poderia gravar **300.000 GB** de dados nele antes de co
 
 nao se economiza em fonte
 
+PC-PARA CLIENTE QUAD HD
 
+Processador AMD Ryzen 7 9800X3D, 4.7GHz (5.2GHz Turbo), 8-Cores 16-Threads, AM5,
+Sem Cooler, 100-100001084WOF
+R$ 3.099,90
+
+Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ti Shadow 2X OC Plus, 16GB, GDDR7,
+DLSS, Ray Tracing, 912-V535-029
+R$ 3.199,90
+
+Placa Mãe MSI B650M Gaming Plus WIFI, Chipset B650, AMD AM5, MATX, DDR5
+R$ 1.299,90
+
+Memória DDR5 Kingston Fury Beast EXPO, 32GB, 5600Mhz, Black, KF556C36BBE-32
+R$ 769,90
+
+Fonte Redragon RGPS, 750W, RGB, 80 Plus Gold, PFC Ativo, Full Modular, GC-PS006-1
+R$ 699,99
+
+Gabinete Gamer NZXT H9 Elite, Mid Tower, Vidro Temperado, Black, ATX, Sem Fonte, Com
+4 Fans, CM-H91EB-01
+R$ 1.849,90
+
+SSD Kingston NV3, 1 TB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 6000 MB/s, Gravação: 4000 MB/s, Azul - SNV3S/1000G
+R$ 469,99
+
+Cooler para Processador DeepCool AS500, ARGB, 140mm, Intel- AMD,
+R-AS500-BKNLMN-G
+R$ 459,99
+
+TOTAL:11.383,79 
+
+-INDICAÇÃO DE MONITOR:
+Monitor Gamer Curvo Samsung Odyssey G5 32", QHD, 165Hz, 1ms, FreeSync, HDR10 - LS32CG552ELMZD
+R$ 1.299,99
