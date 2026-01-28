@@ -93,5 +93,26 @@ Usado para **sincronizar o horário** dos dispositivos na rede ⏰
 
 ---
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Protocolo | Porta padrão | Transporte
+-- | -- | --
+HTTP | 80 | TCP
+HTTPS | 443 | TCP
+FTP | 21 | TCP
+SMTP | 25 | TCP
+IMAP | 143 | TCP
+IMAPS | 993 | TCP
+DNS | 53 | UDP e TCP
+DHCP | 67 (servidor) / 68 (cliente) | UDP
+NTP | 123 | UDP
+TFTP | 69 | UDP
+SSH | 22 | TCP
+ICMP | ❌ Não usa porta | ❌ Não usa TCP/UDP
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
