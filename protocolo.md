@@ -1,61 +1,15 @@
+## Protocolos de Rede
 
+- **ICMP (PING)** – Testa a conectividade da rede.
+- **HTTP** – Acesso a sites sem segurança.
+- **HTTPS** – Acesso a sites com segurança (criptografia).
+- **TCP** – Protocolo de transporte confiável; garante que todos os dados cheguem completos, na ordem correta e sem perdas.
+- **UDP** – Protocolo de transporte rápido; não garante entrega nem ordem dos dados. Muito usado em transmissões em tempo real, como chamadas, lives e TV online.
+- **SMTP** – Protocolo usado para envio de e-mails; funciona em conjunto com o TCP para garantir a entrega.
+- **IMAP** – Protocolo para recebimento de e-mails.
+- **DHCP** – Distribui endereços IP automaticamente na rede, sem repetição.
+- **DNS** – Converte nomes de sites em endereços IP e IPs em nomes.
+- **TFTP** – Protocolo simples para transferência de arquivos.
+- **NTP** – Sincroniza o horário entre dispositivos na rede.
 
-# 🌐 Protocolos de Rede – Resumo
-
-## 📡 ICMP
-
-* **ICMP (Ping)** → Usado para **testar a rede** e verificar conectividade entre máquinas
-  Exemplo: comando `ping`
-
----
-
-## 🌍 HTTP / HTTPS
-
-* **HTTP** → Site **não seguro**
-  Normalmente aparece no navegador com aviso de *“site não confiável”*
-* **HTTPS** → Protocolo de internet **seguro**
-  Usa criptografia para proteger os dados transmitidos
-
----
-
-## 🔗 Protocolos de Transporte
-
-### 📦 TCP
-
-* **TCP (Transmission Control Protocol)**
-* Garante a entrega correta dos dados
-* Usado para acessar sites com **todas as informações completas**
-* Mais lento, porém **confiável**
-
-### ⚡ UDP
-
-* **UDP (User Datagram Protocol)**
-* Usado em **transmissões em tempo real**, como:
-
-  * TV online
-  * Vídeos ao vivo
-  * Jogos online
-* Pode **perder pacotes**, mas a entrega precisa ser rápida
-
----
-
-## ✉️ Protocolos de E-mail
-
-* **SMTP** → Responsável por **enviar e-mails**
-* **IMAP** → Responsável por **receber e-mails**
-  (❗ Correção: o nome correto é **IMAP**, não *IMEP*)
-
----
-
-## 🖧 DHCP
-
-* **DHCP (Dynamic Host Configuration Protocol)**
-* Configurado no **roteador**
-* Responsável por:
-
-  * Distribuir endereços **IP automaticamente**
-  * Facilitar a conexão das máquinas na rede
-
-DNS- CONVERTE O IP PARA NOME, OU ATE INVERSO
-TFTP-PROTOCOLO DE TRANSFERENCIA DE ARQUIVO , É USADO PARA ESSA TRANFERENCIA
 
